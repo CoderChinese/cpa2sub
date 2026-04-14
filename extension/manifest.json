@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "CPA to sub2api Converter",
+  "version": "1.0.0",
+  "description": "在浏览器本地批量将 CPA 账号 JSON 转换为 sub2api JSON。",
+  "action": {
+    "default_title": "CPA Converter",
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "storage"
+  ]
+}
